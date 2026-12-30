@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "359602077816",
+    "firebase_url": "https://sdg11-water-station-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "sdg11-water-station",
+    "storage_bucket": "sdg11-water-station.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:359602077816:android:b848c340f72cf97e146d8d",
+        "android_client_info": {
+          "package_name": "com.example.water_quality_station"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqC1MD-U2tUnkGRXJVsAe47_61ydZC46A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
